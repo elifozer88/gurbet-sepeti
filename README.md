@@ -34,14 +34,11 @@ her maddeyi Türkçeye çeviriyor.
 4. 🇹🇷 **Çevir**: Her madde Türkçeye çevrilir; Almanca orijinali hemen altında durur.
 5. ✅ **Kontrol et**: Profilindeki hassasiyetlere göre *uygun / şüpheli / uygun değil* sonucu (geliştiriliyor).
 
-<!-- Ekran görüntüleri: ekranlar/ klasörüne eklenince aşağıdaki satırlar açılacak -->
-<!--
 <p align="center">
-  <img src="ekranlar/tarama.png" width="240" alt="Tarama ekranı">
-  <img src="ekranlar/maddeler.png" width="240" alt="Madde madde çeviri">
-  <img src="ekranlar/profil.png" width="240" alt="Profil ve çeviri paketi">
+  <img src="ekranlar/tarama.png" width="260" alt="Tarama ekranı: içindekiler listesini çerçeveye al">
+  &nbsp;
+  <img src="ekranlar/profil.png" width="260" alt="Profil: çölyak ve domuz ürünleri seçimi">
 </p>
--->
 
 ### Öne çıkanlar
 
