@@ -16,10 +16,13 @@
 
 ### Neden?
 
-Almanya'da market alışverişinde paketin arkasındaki **"Zutaten"** listesini okumak zor.
-Çölyak hastası biri için *Gerstenmalzextrakt*, domuz eti yemeyen biri için *Gelatine* ya da
-*E 471* gibi kelimeler, ürünü alıp almamaya karar verirken kritik. Gurbet Sepeti bu listeyi
-kameranla okur, her maddeyi Türkçeye çevirir ve senin hassasiyetine göre işaretler.
+Paketin arkasında şöyle bir şey yazıyor:
+
+> *Zutaten: Weizenmehl, Zucker, Gerstenmalzextrakt, Schweinegelatine, Emulgator: E 471*
+
+Almanca bilmiyorsan bunun içinde buğday, arpa ve domuz jelatini olduğunu anlamak zor. Markette
+telefonda tek tek kelime çevirmek de uzun sürüyor. Gurbet Sepeti listeyi tek fotoğrafla okuyup
+her maddeyi Türkçeye çeviriyor.
 
 ### Nasıl çalışır?
 
@@ -44,29 +47,19 @@ kameranla okur, her maddeyi Türkçeye çevirir ve senin hassasiyetine göre iş
 - **Gizlilik**: Hesap yok, sunucu yok. Çekilen fotoğraflar hiçbir yere gönderilmez.
 - **Orijinal her zaman görünür**: Otomatik çeviri yanılabilir; karar için Almanca metin esas alınır.
 - **Üç dil**: Arayüz Türkçe, İngilizce ve Almanca. Açık ve koyu tema.
-- **Erişilebilir**: Büyük dokunma alanları, ekran okuyucu etiketleri, yüksek kontrast.
 
 ### Durum
 
-🚧 **Geliştirme aşamasında**: henüz mağazalarda yok.
+🚧 Geliştirme aşamasında, henüz mağazalarda yok.
 
-| Aşama | Durum |
-|---|---|
-| Kamera, galeri, izinler | ✅ |
-| Cihaz içi metin tanıma + kalite uyarısı | ✅ |
-| İçindekiler listesini maddelere ayırma | ✅ |
-| Cihaz içi DE→TR çeviri, madde madde gösterim | 🧪 Cihaz testinde |
-| Çölyak ve domuz ürünleri sözlükleri | 📝 Diyetisyen onayı bekliyor |
-| Kural motoru: uygun / şüpheli / uygun değil | ⏳ Planlandı |
-| Almanya'da 5 kişiyle iç test | ⏳ Planlandı |
-| Google Play iç test · TestFlight | ⏳ Planlandı |
+- **Çalışan:** etiketi çekip metni okuma, maddelere ayırma, Türkçeye çeviri.
+- **Üzerinde çalışılan:** çölyak (gluten) ve domuz ürünleri için içerik kontrolü.
 
 ### Sağlık uyarısı
 
 > Gurbet Sepeti bir **yardımcı araçtır**, tıbbi tavsiye vermez. Metin tanıma ve otomatik çeviri
 > hata yapabilir; üreticiler tarifleri değiştirebilir. Ciddi alerjin veya çölyak hastalığın varsa
 > son kararı her zaman paketteki orijinal etikete ve doktoruna/diyetisyenine göre ver.
-> Uygulamadaki sözlükler yayından önce bir diyetisyen tarafından onaylanacaktır.
 
 ### Teknoloji
 
@@ -89,11 +82,10 @@ dietary needs: **celiac disease (gluten)** and **pork-derived ingredients** in t
 - **Fully offline**: on-device text recognition and German→Turkish translation (Google ML Kit).
 - **Private by design**: no account, no server; photos never leave the phone.
 - **Original always shown**: machine translation can be wrong, so the German text stays authoritative.
-- **Trilingual UI** (Turkish, English, German), light and dark themes, accessibility built in.
+- **Trilingual UI** (Turkish, English, German), light and dark themes.
 
-**Status:** in active development, not yet in app stores. Camera, OCR, quality hints and ingredient
-parsing are done; item-by-item translation is in device testing; the dietary dictionaries await review by
-a dietitian before the rule engine ships.
+**Status:** in development, not yet in app stores. Reading the label, splitting it into ingredients and
+translating them works; the gluten/pork check is in progress.
 
 **Disclaimer:** this app is an aid, not medical advice. Always check the original label and consult your
 doctor or dietitian.
