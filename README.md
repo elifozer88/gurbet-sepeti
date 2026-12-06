@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🧺 Gurbet Sepeti
+<img src="logo.png" width="160" alt="Gurbet Sepeti logosu: Brezel'li hasır sepet">
+
+# Gurbet Sepeti
 
 **Almanya'daki Türkler için market etiketini okuyan, Türkçeye çeviren ve içeriği kontrol eden mobil uygulama.**
 
