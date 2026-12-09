@@ -37,6 +37,8 @@ her maddeyi Türkçeye çeviriyor.
 <p align="center">
   <img src="ekranlar/tarama.png" width="260" alt="Tarama ekranı: içindekiler listesini çerçeveye al">
   &nbsp;
+  <img src="ekranlar/ceviri.png" width="260" alt="Çeviri ekranı: ürün türü ve etiketteki yazının Türkçesi, altında Almanca aslı">
+  &nbsp;
   <img src="ekranlar/profil.png" width="260" alt="Profil: çölyak ve domuz ürünleri seçimi">
 </p>
 
